@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shreya Sahi – Portfolio</title>
+    <link rel="stylesheet" href="style.css?v=20231130" />
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+    <meta name="theme-color" content="#ff66b2" />
+</head>
+<body class="custom-cursor">
+    <header class="navbar">
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contributions">Open Source Contributions</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education &amp; Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home" class="section hero">
+            <h1 class="hero-title">Shreya Sahi</h1>
+            <p class="subtitle">B.Tech Computer Science (AI &amp; ML) – First Year</p>
+            <p class="intro">Welcome! I am a budding software engineer passionate about AI, machine learning, and open‑source development.</p>
+        </section>
+
+        <!-- About Me -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+            <p>I am currently studying at Newton School of Technology, Pune, pursuing a B.Tech in Computer Science with a focus on AI &amp; ML. My interests include natural language processing, data science, and building simple yet elegant tools.</p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li>Python – example project</li>
+                <li>CLI – example CLI</li>
+                <li>Git – example repo</li>
+                <li>GitHub – example repo</li>
+            </ul>
+        </section>
+
+        <!-- Open Source Contributions -->
+        <section id="contributions" class="section">
+            <h2>Open Source Contributions (S&amp;AI)</h2>
+            <ul class="contrib-list">
+                <li>
+                    <strong>R32‑T031 – Add render_homepage regression tests</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/62" target="_blank" rel="noopener">GitHub PR #62</a><br />
+                    Summary: Added regression tests for the homepage covering empty recommendations, three returned recommendations, and duplicate book titles, along with test execution evidence.
+                </li>
+                <li>
+                    <strong>R32‑T032 – Define scraper supported input boundaries</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/63" target="_blank" rel="noopener">GitHub PR #63</a><br />
+                    Summary: Added three BeautifulSoup scraper tests covering an empty results container, a minimally valid Python job card, and case‑insensitive Python matching that excludes non‑Python jobs.
+                </li>
+                <li>
+                    <strong>R32‑T033 – Add make_table independent reference tests and documentation</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/64" target="_blank" rel="noopener">GitHub PR #64</a><br />
+                    Summary: Added 22 independent reference test cases and documentation for <code>make_table()</code>, covering input boundaries, percentage styling thresholds, ordering, formatting, and input immutability; the independent and native test suites passed.
+                </li>
+                <li>
+                    <strong>R32‑T034 – Add bookstore invariant property tests and documentation</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/65" target="_blank" rel="noopener">GitHub PR #65</a><br />
+                    Summary: Added deterministic property and invariant tests for the bookstore project, checking inventory availability, stock conservation, reserve‑release identity, input immutability, pricing monotonicity, and catalog ordering across bounded operations.
+                </li>
+                <li>
+                    <strong>R32‑T035 – Make double verification repeatable</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/66" target="_blank" rel="noopener">GitHub PR #66</a><br />
+                    Summary: Added deterministic tests for <code>double()</code> covering zero, positive inputs, and repeatability, together with a focused verification script; **Pytest and Ruff validation remained outstanding because the available environment used Python 3.9.6 while the project requires Python 3.14 or later**.
+                </li>
+                <li>
+                    <strong>R32‑T036 – Simplify one responsibility in print_at</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/67" target="_blank" rel="noopener">GitHub PR #67</a><br />
+                    Summary: Extracted cursor‑position formatting into a separate <code>_format_position()</code> helper and added focused tests for the output of <code>print_at()</code> with different row and text inputs.
+                </li>
+                <li>
+                    <strong>R32‑T037 – Add runnable SpaceRocks example</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/74" target="_blank" rel="noopener">GitHub PR #74</a><br />
+                    Summary: Added a runnable SpaceRocks game example with focused tests, expected input/output documentation, and execution evidence.
+                </li>
+                <li>
+                    <strong>R32‑T038 – Cover Sequence abstract instantiation failure</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/76" target="_blank" rel="noopener">GitHub PR #76</a><br />
+                    Summary: Documented the abstract contract of <code>Sequence</code> and added tests for its expected <code>TypeError</code> on direct instantiation, while verifying that concrete sequence implementations continue to work.
+                </li>
+                <li>
+                    <strong>R32‑T039 – Measure get_price_with_tax work</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/78" target="_blank" rel="noopener">GitHub PR #78</a><br />
+                    Summary: Documented the time and space complexity of <code>get_price_with_tax()</code>, added four regression tests, and included benchmarks for mapping over 1,000, 10,000, and 100,000 prices.
+                </li>
+                <li>
+                    <strong>R32‑T040 – Strengthen truncate regression tests</strong>: <a href="https://github.com/S-AI-Projects/materials/pull/79" target="_blank" rel="noopener">GitHub PR #79</a><br />
+                    Summary: Added parameterized regression tests for positive, negative, zero and decimal‑place inputs, verified truncation toward zero and the float return type, and included mutation‑test evidence.
+                </li>
+            </ul>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>FIGUROUT – Career Discovery Platform</h3>
+                    <p><strong>Problem:</strong> Indian high‑school students need personalized career guidance.</p>
+                    <p><strong>Solution:</strong> Web platform offering recommendations, pathways, simulations, and AI‑powered guidance using Google Gemma 4.</p>
+                    <p><strong>Stack:</strong> React, Node.js, Express, TypeScript, SQLite.</p>
+                    <p><strong>Repository:</strong> <a href="https://github.com/shreyasahi1308-sudo/CodeX" target="_blank" rel="noopener">github.com/shreyasahi1308-sudo/CodeX</a></p>
+                </article>
+                <article class="project-card">
+                    <h3>minigit – Git Rebuilt in Python</h3>
+                    <p><strong>Problem:</strong> Learning Git internals is difficult without an inspectable implementation.</p>
+                    <p><strong>Solution:</strong> Pure‑Python implementation providing object store, SHA‑1 hashing, and core commands mirroring Git functionality.</p>
+                    <p><strong>Stack:</strong> Python.</p>
+                    <p><strong>Repository:</strong> <a href="https://github.com/shreyasahi1308-sudo/minigit" target="_blank" rel="noopener">github.com/shreyasahi1308-sudo/minigit</a></p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Education & Achievements -->
+        <section id="education" class="section">
+            <h2>Education &amp; Achievements</h2>
+            <p><strong>Degree:</strong> B.Tech Computer Science (AI &amp; ML)</p>
+            <p><strong>Institution:</strong> Newton School of Technology, Pune</p>
+            <p><strong>Expected graduation:</strong> 2030</p>
+            <ul class="achievements-list">
+                <!-- No invented achievements; list stays empty -->
+            </ul>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+                <li><a href="https://github.com/shreyasahi1308-sudo" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/shreya-sahi-8a897b452/" target="_blank" rel="noopener">LinkedIn</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Shreya Sahi. All rights reserved.</p>
+    </footer>
+
+    <script src="cursor.js"></script>
+</body>
+</html>
